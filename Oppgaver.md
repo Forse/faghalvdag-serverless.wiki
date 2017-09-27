@@ -9,9 +9,6 @@ Bli kjent med [konsepter](https://docs.microsoft.com/en-us/azure/azure-functions
 * [Http trigger med output til queue](https://docs.microsoft.com/en-us/azure/azure-functions/functions-integrate-storage-queue-output-binding)
 
 # Hopster
-* Hekte seg på abnonnementsystemet for å kunne starte/stoppe mottak av flasker.
-* Lage endepunkt for sikkert mottak av flasker 
-* ...
 
 # Bonusoppgaver
 Test ut alternative microservice rammeverk.
