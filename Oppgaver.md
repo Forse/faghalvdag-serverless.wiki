@@ -50,20 +50,26 @@ NB: Det er viktig å merke seg at vi har en begrensning på hvor ofte man kan sp
 
 Vi ønsker at hvert lag lager en webhook som er starten på samlebåndet. Denne webhooken skal registreres på [lagsiden](https://hopster.azurewebsites.net/team) deres. Derfra kan også samlebåndet startes. Vi vil da `POST`e flasker på samlebåndet med jevne mellomrom. Formatet kommer til å være den samme som for enkeltflasker. Se over.
 
+Her er utfordringen å lagre unna flaskene som kommer og deretter trigge processering av disse. Bruk gjerne en "kø" av noe slag. Blob storage, table storage, database, event hubs, service bus etc. kan være gode alternativer.
+
 ### 2. Fyll på flaskene
 
+**Endepunkter**
+Fylle på en flaske: 
+`POST /api/brewingmachine/fillbottle/{bottleId}`
 
+Når en flaske fylles, blir det mindre og mindre på tanken for den gitte øltypen. Det er viktig at dere overvåker nivået og fyller opp ved behov.
+
+Hente nivå på container: 
+`GET /api/level/{beerType}`
+
+Fylle på container: 
+`POST /api/brewingmachine/fillContainer/{beerType}`
+
+NB: Fylle på container tar lang tid. Maskinen er ubrukelig i mellomtida.
 
 ### 3. Kjør til butikken
 
-
-* Opprett en funksjon som aksepterer mottak av flasker. Husk detaljert logging om noe skulle gå galt.
-* Deploy om du jobber lokalt på egen maskin. Lagre adressen til funksjonen på lagets side.
-* Start transportbåndet og se at du klarer å motta flasker.
-* Lagre innholdet til table storage. Verifiser Azure Storage Explorer.
-* Videresend innholdet til en egen kø.
-* Kall api-funksjonen for å fylle på flasken, og oppdater tilsvarende i table storage.
-* ..
 
 # Bonusoppgaver
 Test ut alternative microservice rammeverk.
