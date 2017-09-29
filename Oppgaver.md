@@ -83,7 +83,7 @@ Denne forventer en `body` på dette formatet:
 
 ```
 {
-	"bottleIds": ["5c47eb0d-56dc-43ed-a07d-2bf2228c170e", "5c47eb0d-56dc-43ed-a07d-2bf2228c170e"]
+	"bottleIds": ["{bottleId1}","{bottleId2}", ... ,"{bottleId24}"]
 }
 ```
 
