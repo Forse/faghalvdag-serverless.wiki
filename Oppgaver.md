@@ -14,9 +14,13 @@ Bli kjent med [konsepter](https://docs.microsoft.com/en-us/azure/azure-functions
 
 Registrer laget ditt på [hopster.azurewebsites.net](https://hopster.azurewebsites.net/)
 
-## Generelt om api-er
+## Generelt
 
 Alle kall som går mot `/api` krever en api-nøkkel. Du må derfor legge det i header eller som query parameter med argument-navn `apiKey`. Har du glemt hva api-nøkkelen din er, får du tak i denne med å gå til din [lagside](https://hopster.azurewebsites.net/team).
+
+## Prosessen/Spillet
+
+Målet er at man skal få en tomflaske, fylle denne med øl, vente på fermentering og deretter sende de til butikken.
 
 ### 1. Få tak i flasker
 
