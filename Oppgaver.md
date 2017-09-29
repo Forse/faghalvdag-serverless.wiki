@@ -10,7 +10,7 @@ Bli kjent med [konsepter](https://docs.microsoft.com/en-us/azure/azure-functions
 
 # Hopster
 
-
+![](https://raw.githubusercontent.com/Forse/faghalvdag-serverless/master/process.jpg)
 
 ## Registrering
 
