@@ -16,15 +16,35 @@ Registrer laget ditt på [hopster.azurewebsites.net](https://hopster.azurewebsit
 
 ## Generelt om api-er
 
-Alle kall som går mot `/api` krever en api-nøkkel. Du må derfor legge det i header eller som query parameter med argument-navn `apiKey`. Har du glemt hva api-nøkkelen din er, får du tak i denne med å gå til din [lagside].(https://hopster.azurewebsites.net/team)
+Alle kall som går mot `/api` krever en api-nøkkel. Du må derfor legge det i header eller som query parameter med argument-navn `apiKey`. Har du glemt hva api-nøkkelen din er, får du tak i denne med å gå til din [lagside](https://hopster.azurewebsites.net/team).
 
 ### 1. Få tak i flasker
 
-**Enkeltflasker**
+**Enkeltflasker** `POST /api/conveyorbelt/step`
 
-Endepunkt: `/api/`
+Denne vil returnere en flaske. Typisk respons ser ca slik ut:
 
-**Samlebånd**
+```
+{
+    "teamId": "c3a6011f-64ca-4e6d-a397-dd4145f1bfb4",
+    "beerType": "Pilsner",
+    "label": "Freaking Piping Dollar Bill",
+    "content": 0,
+    "maxContent": 50,
+    "state": 0,
+    "corkedTime": null,
+    "consumeBefore": null,
+    "fermentationSeconds": 20,
+    "id": "03970389-98fa-4efd-b4a0-a04557f0873c",
+    "createdTime": "2017-09-29T08:52:59.6435680+00:00",
+    "updatedTime": "2017-09-29T08:52:59.6435683+00:00"
+}
+```
+NB: Det er viktig å merke seg at vi har en begrensning på hvor ofte man kan spørre etter enkeltflasker. Vi oppfordrer dere sterkt til å implementere et samlebånd-konsept. Dere kan dog vente med dette til ende-til-ende-løpet er ferdig. Dette avhenger av hvor raskt dere ønsker å øke poeng-scoren.
+
+**Samlebånd** ``
+
+Vi ønsker at hvert lag lager en webhook som er starten på samlebåndet. Denne webhooken skal registreres på team-siden deres. Derfra kan også samlebåndet startes. Vi vil da `POST`e flasker på samlebåndet med jevne mellomrom. Formatet kommer til å være den samme som for enkeltflasker. Se over.
 
 ### 2. Fyll på flaskene
 
