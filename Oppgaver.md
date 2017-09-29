@@ -10,6 +10,8 @@ Bli kjent med [konsepter](https://docs.microsoft.com/en-us/azure/azure-functions
 
 # Hopster
 
+
+
 ## Registrering
 
 Registrer laget ditt på [hopster.azurewebsites.net](https://hopster.azurewebsites.net/)
