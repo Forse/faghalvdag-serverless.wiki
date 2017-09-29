@@ -46,9 +46,9 @@ Denne vil returnere en flaske. Typisk respons ser ca slik ut:
 ```
 NB: Det er viktig å merke seg at vi har en begrensning på hvor ofte man kan spørre etter enkeltflasker. Vi oppfordrer dere sterkt til å implementere et samlebånd-konsept. Dere kan dog vente med dette til ende-til-ende-løpet er ferdig. Dette avhenger av hvor raskt dere ønsker å øke poeng-scoren.
 
-**Samlebånd** ``
+**Samlebånd**
 
-Vi ønsker at hvert lag lager en webhook som er starten på samlebåndet. Denne webhooken skal registreres på team-siden deres. Derfra kan også samlebåndet startes. Vi vil da `POST`e flasker på samlebåndet med jevne mellomrom. Formatet kommer til å være den samme som for enkeltflasker. Se over.
+Vi ønsker at hvert lag lager en webhook som er starten på samlebåndet. Denne webhooken skal registreres på [lagsiden](https://hopster.azurewebsites.net/team) deres. Derfra kan også samlebåndet startes. Vi vil da `POST`e flasker på samlebåndet med jevne mellomrom. Formatet kommer til å være den samme som for enkeltflasker. Se over.
 
 ### 2. Fyll på flaskene
 
