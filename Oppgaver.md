@@ -15,7 +15,7 @@ Bli kjent med [konsepter](https://docs.microsoft.com/en-us/azure/azure-functions
 
 ## Generelt om api-er
 
-Alle kall som går mot `/api` krever en api-nøkkel. Du må derfor legge det i header eller som query parameter med argument-navn `apiKey`. Har du glemt hva api-nøkkelen din er, får du tak i denne med å gå til din lagside: [hopster.azurewebsites.net/team](https://hopster.azurewebsites.net/team)
+Alle kall som går mot `/api` krever en api-nøkkel. Du må derfor legge det i header eller som query parameter med argument-navn `apiKey`. Har du glemt hva api-nøkkelen din er, får du tak i denne med å gå til din [lagside].(https://hopster.azurewebsites.net/team)
 
 ### 1. Få tak i flasker
 
