@@ -66,7 +66,7 @@ Når en flaske fylles, blir det mindre og mindre på tanken for den gitte øltyp
 
 Hente nivå på container: 
 
-`GET /api/level/{beerType}`
+`GET /api/brewingmachine/level/{beerType}`
 
 Fylle på container: 
 
