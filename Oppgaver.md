@@ -22,7 +22,7 @@ Alle kall som går mot `/api` krever en api-nøkkel. Du må derfor legge det i h
 
 ## Prosessen/Spillet
 
-Målet er at man skal få en tomflaske, fylle denne med øl, vente på fermentering og deretter sende de til butikken.
+Målet er at man skal få tomflasker, fylle de med øl, vente på fermentering og deretter sende de til butikken.
 
 ### 1. Få tak i flasker
 
