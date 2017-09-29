@@ -46,7 +46,7 @@ Denne vil returnere en flaske. Typisk respons ser ca slik ut:
     "updatedTime": "2017-09-29T08:52:59.6435683+00:00"
 }
 ```
-NB: Det er viktig å merke seg at vi har en begrensning på hvor ofte man kan spørre etter enkeltflasker. Vi oppfordrer dere sterkt til å implementere et samlebånd-konsept. Dere kan dog vente med dette til ende-til-ende-løpet er ferdig. Dette avhenger av hvor raskt dere ønsker å øke poeng-scoren.
+NB: Det er viktig å merke seg at vi har en begrensning/overraskelse på hvor ofte man kan spørre etter enkeltflasker. Vi oppfordrer dere sterkt til å implementere et samlebånd-konsept. Dere kan dog vente med dette til ende-til-ende-løpet er ferdig. Dette avhenger av hvor raskt dere ønsker å øke poeng-scoren.
 
 **Samlebånd**
 
