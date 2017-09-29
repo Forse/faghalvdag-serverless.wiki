@@ -55,10 +55,11 @@ Her er utfordringen å lagre unna flaskene som kommer og deretter trigge process
 ### 2. Fyll på flaskene
 
 **Endepunkter**
+
 Fylle på en flaske: 
 `POST /api/brewingmachine/fillbottle/{bottleId}`
 
-Når en flaske fylles, blir det mindre og mindre på tanken for den gitte øltypen. Det er viktig at dere overvåker nivået og fyller opp ved behov.
+Når en flaske fylles, blir det mindre og mindre på tanken for den gitte øltypen. *Det er viktig at dere overvåker nivået og fyller opp ved behov.*
 
 Hente nivå på container: 
 `GET /api/level/{beerType}`
@@ -70,6 +71,21 @@ NB: Fylle på container tar lang tid. Maskinen er ubrukelig i mellomtida.
 
 ### 3. Kjør til butikken
 
+Når en flaske er ferdig fermentert, kan sendes til butikken. 
+
+Sende enkeltflasker:
+`POST /api/bottleshop/ship/{bottleId}`
+
+Sende kasser:
+`POST /api/bottleshop/ship/case`
+
+Denne forventer en `body` på dette formatet:
+
+```
+{
+	"bottleIds": ["5c47eb0d-56dc-43ed-a07d-2bf2228c170e", "5c47eb0d-56dc-43ed-a07d-2bf2228c170e"]
+}
+```
 
 # Bonusoppgaver
 Test ut alternative microservice rammeverk.
