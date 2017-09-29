@@ -10,6 +10,36 @@ Bli kjent med [konsepter](https://docs.microsoft.com/en-us/azure/azure-functions
 
 # Hopster
 
+## Registrering
+* Registrer laget ditt på [hopster.azurewebsites.net](https://hopster.azurewebsites.net/)
+
+## Generelt om api-er
+
+Alle kall som går mot `/api` krever en api-nøkkel. Du må derfor legge det i header eller som query parameter med argument-navn `apiKey`. Har du glemt hva api-nøkkelen din er, får du tak i denne med å gå til din lagside: [hopster.azurewebsites.net/team](https://hopster.azurewebsites.net/team)
+
+### 1. Få tak i flasker
+
+**Enkeltflasker**
+
+Endepunkt: `/api/`
+
+**Samlebånd**
+
+### 2. Fyll på flaskene
+
+
+
+### 3. Kjør til butikken
+
+
+* Opprett en funksjon som aksepterer mottak av flasker. Husk detaljert logging om noe skulle gå galt.
+* Deploy om du jobber lokalt på egen maskin. Lagre adressen til funksjonen på lagets side.
+* Start transportbåndet og se at du klarer å motta flasker.
+* Lagre innholdet til table storage. Verifiser Azure Storage Explorer.
+* Videresend innholdet til en egen kø.
+* Kall api-funksjonen for å fylle på flasken, og oppdater tilsvarende i table storage.
+* ..
+
 # Bonusoppgaver
 Test ut alternative microservice rammeverk.
 * [serverless.com](https://serverless.com/)
